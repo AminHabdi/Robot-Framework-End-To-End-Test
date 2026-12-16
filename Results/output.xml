@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.15.2 on win32)" generated="2026-12-16T22:48:26.989330" rpa="false" schemaversion="5">
+<suite id="s1" name="End To End" source="C:\Users\rhmnh\Desktop\TestAutomation\Frameworks\robot-script\end_to_end\tests\EndToEnd\End_To_End.robot">
+<test id="s1-t1" name="Should be able to access both sites" line="19">
+<kw name="Begin Web Test" owner="CommonWeb" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-16T22:48:27.546288" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-16T22:48:27.546075" elapsed="1.348827"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-16T22:48:28.895440" elapsed="0.041176"/>
+</kw>
+<status status="PASS" start="2026-12-16T22:48:27.545279" elapsed="1.391671"/>
+</kw>
+<kw name="Go to Landing Page" owner="FrontOfficeApp">
+<kw name="Navigate To" owner="FrontOffice.Landing">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-12-16T22:48:28.939666" level="INFO">Opening url 'https://automationplayground.com/front-office/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-12-16T22:48:28.939376" elapsed="0.892824"/>
+</kw>
+<status status="PASS" start="2026-12-16T22:48:28.938855" elapsed="0.893648"/>
+</kw>
+<kw name="Verify Page Loaded" owner="FrontOffice.Landing">
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<msg time="2026-12-16T22:48:35.247504" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-23.png"&gt;&lt;img src="selenium-screenshot-23.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-16T22:48:35.247979" level="FAIL">Element 'id=mainNav' did not appear in 5 seconds.</msg>
+<arg>${LANDING_NAVIGATION_ELEMENT}</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="FAIL" start="2026-12-16T22:48:29.834069" elapsed="5.441229">Element 'id=mainNav' did not appear in 5 seconds.</status>
+</kw>
+<status status="FAIL" start="2026-12-16T22:48:29.833175" elapsed="5.442513">Element 'id=mainNav' did not appear in 5 seconds.</status>
+</kw>
+<status status="FAIL" start="2026-12-16T22:48:28.938006" elapsed="6.337841">Element 'id=mainNav' did not appear in 5 seconds.</status>
+</kw>
+<kw name="Go to Landing Page" owner="BackofficeApp">
+<status status="NOT RUN" start="2026-12-16T22:48:35.276498" elapsed="0.000091"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="NOT RUN" start="2026-12-16T22:48:35.277137" elapsed="0.000071"/>
+</kw>
+<kw name="End Web Test" owner="CommonWeb" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-12-16T22:48:35.278195" elapsed="2.256129"/>
+</kw>
+<status status="PASS" start="2026-12-16T22:48:35.277855" elapsed="2.256634"/>
+</kw>
+<doc>This is test 1</doc>
+<tag>test1</tag>
+<status status="FAIL" start="2026-12-16T22:48:27.544244" elapsed="9.990479">Element 'id=mainNav' did not appear in 5 seconds.</status>
+</test>
+<doc>This is my end to end suite</doc>
+<status status="FAIL" start="2026-12-16T22:48:26.991415" elapsed="10.544013"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">test1</stat>
+</tag>
+<suite>
+<stat name="End To End" id="s1" pass="0" fail="1" skip="0">End To End</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
